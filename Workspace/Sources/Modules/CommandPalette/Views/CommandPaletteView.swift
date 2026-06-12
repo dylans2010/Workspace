@@ -5,6 +5,7 @@ struct CommandPaletteView: View {
     @Environment(\.dismiss) private var dismiss
     var onNoteSelected: (Note) -> Void
     var onFolderSelected: (Folder) -> Void
+    var onAISuiteSelected: () -> Void
 
     var body: some View {
         VStack(spacing: 0) {
@@ -24,6 +25,9 @@ struct CommandPaletteView: View {
                 dismiss()
             }, onFolderCreate: { folder in
                 onFolderSelected(folder)
+                dismiss()
+            }, onAISuiteOpen: {
+                onAISuiteSelected()
                 dismiss()
             })) { action in
                 Button(action: action.action) {

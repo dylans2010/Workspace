@@ -6,11 +6,12 @@ final class AIService: NSObject, ObservableObject {
     private let session = URLSession.shared
     private let openRouterURL = URL(string: "https://openrouter.ai/api/v1/chat/completions")!
 
-    private let requestQueue = OperationQueue()
+    // Simple concurrency tracking
+    @MainActor private var activeRequests = 0
+    private let maxConcurrentRequests = 3
 
     private override init() {
         super.init()
-        requestQueue.maxConcurrentOperationCount = 3 // Rate limiting: max 3 concurrent requests
     }
 
     private var apiKey: String {
@@ -18,6 +19,14 @@ final class AIService: NSObject, ObservableObject {
     }
 
     func generateResponse(messages: [AIMessage], model: String = AIModelConfig.gpt4o.id, retryCount: Int = 3) async throws -> String {
+        // Simple non-blocking wait
+        while await getActiveRequests() >= maxConcurrentRequests {
+            try? await Task.sleep(nanoseconds: 100_000_000) // 0.1s
+        }
+
+        await incrementActiveRequests()
+        defer { Task { await decrementActiveRequests() } }
+
         var lastError: Error?
 
         for attempt in 0..<retryCount {
@@ -63,6 +72,13 @@ final class AIService: NSObject, ObservableObject {
     func streamResponse(messages: [AIMessage], model: String = AIModelConfig.gpt4o.id) -> AsyncThrowingStream<String, Error> {
         return AsyncThrowingStream { continuation in
             Task {
+                while await getActiveRequests() >= maxConcurrentRequests {
+                    try? await Task.sleep(nanoseconds: 100_000_000)
+                }
+
+                await incrementActiveRequests()
+                defer { Task { await decrementActiveRequests() } }
+
                 let requestBody = AIRequest(model: model, messages: messages, stream: true)
                 let jsonData = try JSONEncoder().encode(requestBody)
 
@@ -103,4 +119,8 @@ final class AIService: NSObject, ObservableObject {
             }
         }
     }
+
+    @MainActor private func getActiveRequests() -> Int { activeRequests }
+    @MainActor private func incrementActiveRequests() { activeRequests += 1 }
+    @MainActor private func decrementActiveRequests() { activeRequests -= 1 }
 }

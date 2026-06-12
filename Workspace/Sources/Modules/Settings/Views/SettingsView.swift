@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct SettingsView: View {
-    @AppStorage("OpenRouterAPIKey") private var apiKey = ""
+    @State private var apiKey = KeychainService.shared.get(for: "OpenRouterAPIKey") ?? ""
     @AppStorage("DefaultAIModel") private var defaultModel = AIModelConfig.gpt4o.id
 
     var body: some View {
@@ -9,6 +9,9 @@ struct SettingsView: View {
             Section("AI Configuration") {
                 SecureField("OpenRouter API Key", text: $apiKey)
                     .textFieldStyle(.roundedBorder)
+                    .onChange(of: apiKey) { _, newValue in
+                        KeychainService.shared.save(newValue, for: "OpenRouterAPIKey")
+                    }
 
                 Picker("Default Model", selection: $defaultModel) {
                     ForEach(AIModelConfig.defaultModels) { model in

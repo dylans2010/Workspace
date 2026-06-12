@@ -18,7 +18,7 @@ final class CommandPaletteViewModel {
         self.context = context
     }
 
-    func getActions(onNoteCreate: @escaping (Note) -> Void, onFolderCreate: @escaping (Folder) -> Void) -> [CommandAction] {
+    func getActions(onNoteCreate: @escaping (Note) -> Void, onFolderCreate: @escaping (Folder) -> Void, onAISuiteOpen: @escaping () -> Void) -> [CommandAction] {
         var actions: [CommandAction] = [
             CommandAction(title: "New Note", icon: "plus.circle") {
                 let note = Note(title: "New Note")
@@ -29,6 +29,13 @@ final class CommandPaletteViewModel {
                 let folder = Folder(name: "New Folder")
                 self.context.insert(folder)
                 onFolderCreate(folder)
+            },
+            CommandAction(title: "New Document", icon: "doc.badge.plus") {
+                let doc = Document(title: "New Document")
+                self.context.insert(doc)
+            },
+            CommandAction(title: "Open AI Writing Suite", icon: "sparkles") {
+                onAISuiteOpen()
             }
         ]
 

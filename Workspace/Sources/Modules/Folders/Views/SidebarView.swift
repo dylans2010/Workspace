@@ -9,13 +9,20 @@ struct SidebarView: View {
     @State private var newFolderName = ""
     @Binding var selectedFolder: Folder?
     @Binding var selectedNote: Note?
+    @Binding var isDocumentsSelected: Bool
 
     var body: some View {
-        List(selection: $selectedFolder) {
+        List {
+            Section("Library") {
+                NavigationLink(destination: Text("Documents"), isActive: $isDocumentsSelected) {
+                    Label("Documents", systemImage: "doc.on.doc")
+                }
+            }
+
             Section("Folders") {
                 ForEach(rootFolders) { folder in
                     if let vm = folderViewModel {
-                        FolderRow(folder: folder, viewModel: vm)
+                        FolderRow(folder: folder, viewModel: vm, selectedFolder: $selectedFolder)
                             .onDrag { NSItemProvider(object: folder.id.uuidString as NSString) }
                             .onDrop(of: [.text], delegate: FolderDropDelegate(target: folder, viewModel: vm))
                     }
@@ -75,23 +82,33 @@ struct FolderDropDelegate: DropDelegate {
 struct FolderRow: View {
     let folder: Folder
     let viewModel: FolderViewModel
+    @Binding var selectedFolder: Folder?
 
     var body: some View {
         DisclosureGroup(
+            isExpanded: .constant(true),
             content: {
                 if let children = folder.children?.sorted(by: { $0.name < $1.name }) {
                     ForEach(children) { child in
-                        FolderRow(folder: child, viewModel: viewModel)
+                        FolderRow(folder: child, viewModel: viewModel, selectedFolder: $selectedFolder)
                     }
                 }
             },
             label: {
-                Label(folder.name, systemImage: "folder")
-                    .contextMenu {
-                        Button("Delete", role: .destructive) {
-                            viewModel.deleteFolder(folder)
-                        }
+                HStack {
+                    Label(folder.name, systemImage: "folder")
+                    Spacer()
+                }
+                .contentShape(Rectangle())
+                .onTapGesture {
+                    selectedFolder = folder
+                }
+                .contextMenu {
+                    Button("Delete", role: .destructive) {
+                        viewModel.deleteFolder(folder)
                     }
+                }
+                .background(selectedFolder?.id == folder.id ? Color.accentColor.opacity(0.2) : Color.clear)
             }
         )
     }

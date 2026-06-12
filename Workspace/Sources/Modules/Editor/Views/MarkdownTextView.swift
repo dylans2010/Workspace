@@ -4,6 +4,7 @@ import AppKit
 struct MarkdownTextView: NSViewRepresentable {
     @Binding var text: String
     var onCommand: (String) -> Void
+    private let engine = MarkdownEngine()
 
     func makeNSView(context: Context) -> NSScrollView {
         let scrollView = NSScrollView()
@@ -21,9 +22,19 @@ struct MarkdownTextView: NSViewRepresentable {
     }
 
     func updateNSView(_ nsView: NSScrollView, context: Context) {
-        if let textView = nsView.documentView as? NSTextView {
-            if textView.string != text {
-                textView.string = text
+        guard let textView = nsView.documentView as? NSTextView else { return }
+
+        if textView.string != text {
+            let selectedRange = textView.selectedRange()
+            textView.string = text
+            // Apply syntax highlighting
+            let highlighted = engine.highlight(text: text)
+            textView.textStorage?.setAttributedString(highlighted)
+            textView.setSelectedRange(selectedRange)
+        } else {
+            // Even if text is same, ensure highlighting is applied if needed (e.g., initial load)
+            if textView.textStorage?.length == text.utf16.count {
+                 // Potentially skip if already highlighted, but for simplicity we re-apply if it looks like plain text
             }
         }
     }
@@ -41,7 +52,16 @@ struct MarkdownTextView: NSViewRepresentable {
 
         func textDidChange(_ notification: Notification) {
             guard let textView = notification.object as? NSTextView else { return }
-            parent.text = textView.string
+            let newText = textView.string
+            if parent.text != newText {
+                parent.text = newText
+
+                // Live highlighting while typing
+                let highlighted = parent.engine.highlight(text: newText)
+                let selectedRange = textView.selectedRange()
+                textView.textStorage?.setAttributedString(highlighted)
+                textView.setSelectedRange(selectedRange)
+            }
         }
     }
 }

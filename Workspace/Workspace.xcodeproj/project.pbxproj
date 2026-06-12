@@ -1,0 +1,539 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* BEGIN PBXBuildFile */
+		10000001 /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = 20000001 /* SettingsView.swift */; };
+		10000002 /* CommandPaletteViewModel.swift */ = {isa = PBXBuildFile; fileRef = 20000002 /* CommandPaletteViewModel.swift */; };
+		10000003 /* CommandPaletteView.swift */ = {isa = PBXBuildFile; fileRef = 20000003 /* CommandPaletteView.swift */; };
+		10000004 /* FolderViewModel.swift */ = {isa = PBXBuildFile; fileRef = 20000004 /* FolderViewModel.swift */; };
+		10000005 /* SidebarView.swift */ = {isa = PBXBuildFile; fileRef = 20000005 /* SidebarView.swift */; };
+		10000006 /* NoteViewModel.swift */ = {isa = PBXBuildFile; fileRef = 20000006 /* NoteViewModel.swift */; };
+		10000007 /* NoteListView.swift */ = {isa = PBXBuildFile; fileRef = 20000007 /* NoteListView.swift */; };
+		10000008 /* EditorViewModel.swift */ = {isa = PBXBuildFile; fileRef = 20000008 /* EditorViewModel.swift */; };
+		10000009 /* MarkdownEngine.swift */ = {isa = PBXBuildFile; fileRef = 20000009 /* MarkdownEngine.swift */; };
+		10000010 /* MarkdownTextView.swift */ = {isa = PBXBuildFile; fileRef = 20000010 /* MarkdownTextView.swift */; };
+		10000011 /* MarkdownEditorView.swift */ = {isa = PBXBuildFile; fileRef = 20000011 /* MarkdownEditorView.swift */; };
+		10000012 /* AIWritingViewModel.swift */ = {isa = PBXBuildFile; fileRef = 20000012 /* AIWritingViewModel.swift */; };
+		10000013 /* AIModels.swift */ = {isa = PBXBuildFile; fileRef = 20000013 /* AIModels.swift */; };
+		10000014 /* AIWritingSuiteView.swift */ = {isa = PBXBuildFile; fileRef = 20000014 /* AIWritingSuiteView.swift */; };
+		10000015 /* AIService.swift */ = {isa = PBXBuildFile; fileRef = 20000015 /* AIService.swift */; };
+		10000016 /* DocumentViewModel.swift */ = {isa = PBXBuildFile; fileRef = 20000016 /* DocumentViewModel.swift */; };
+		10000017 /* DocumentDetailView.swift */ = {isa = PBXBuildFile; fileRef = 20000017 /* DocumentDetailView.swift */; };
+		10000018 /* ExportService.swift */ = {isa = PBXBuildFile; fileRef = 20000018 /* ExportService.swift */; };
+		10000019 /* PersistenceController.swift */ = {isa = PBXBuildFile; fileRef = 20000019 /* PersistenceController.swift */; };
+		10000020 /* Folder.swift */ = {isa = PBXBuildFile; fileRef = 20000020 /* Folder.swift */; };
+		10000021 /* Note.swift */ = {isa = PBXBuildFile; fileRef = 20000021 /* Note.swift */; };
+		10000022 /* Document.swift */ = {isa = PBXBuildFile; fileRef = 20000022 /* Document.swift */; };
+		10000023 /* KeychainService.swift */ = {isa = PBXBuildFile; fileRef = 20000023 /* KeychainService.swift */; };
+		10000024 /* MainContentView.swift */ = {isa = PBXBuildFile; fileRef = 20000024 /* MainContentView.swift */; };
+		10000025 /* WorkspaceApp.swift */ = {isa = PBXBuildFile; fileRef = 20000025 /* WorkspaceApp.swift */; };
+/* END PBXBuildFile */
+
+/* BEGIN PBXFileReference */
+		20000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		20000002 /* CommandPaletteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteViewModel.swift; sourceTree = "<group>"; };
+		20000003 /* CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteView.swift; sourceTree = "<group>"; };
+		20000004 /* FolderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderViewModel.swift; sourceTree = "<group>"; };
+		20000005 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		20000006 /* NoteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteViewModel.swift; sourceTree = "<group>"; };
+		20000007 /* NoteListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteListView.swift; sourceTree = "<group>"; };
+		20000008 /* EditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = "<group>"; };
+		20000009 /* MarkdownEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownEngine.swift; sourceTree = "<group>"; };
+		20000010 /* MarkdownTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownTextView.swift; sourceTree = "<group>"; };
+		20000011 /* MarkdownEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownEditorView.swift; sourceTree = "<group>"; };
+		20000012 /* AIWritingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIWritingViewModel.swift; sourceTree = "<group>"; };
+		20000013 /* AIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIModels.swift; sourceTree = "<group>"; };
+		20000014 /* AIWritingSuiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIWritingSuiteView.swift; sourceTree = "<group>"; };
+		20000015 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		20000016 /* DocumentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentViewModel.swift; sourceTree = "<group>"; };
+		20000017 /* DocumentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailView.swift; sourceTree = "<group>"; };
+		20000018 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		20000019 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		20000020 /* Folder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Folder.swift; sourceTree = "<group>"; };
+		20000021 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		20000022 /* Document.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Document.swift; sourceTree = "<group>"; };
+		20000023 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		20000024 /* MainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
+		20000025 /* WorkspaceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceApp.swift; sourceTree = "<group>"; };
+		8D1107270486CEB800E47090 /* Workspace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Workspace.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* END PBXFileReference */
+
+/* BEGIN PBXFrameworksBuildPhase */
+		8D1107290486CEB800E47090 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* END PBXFrameworksBuildPhase */
+
+/* BEGIN PBXGroup */
+		8D1107230486CEB800E47090 = {
+			isa = PBXGroup;
+			children = (
+				8D1107310486CEB800E47090 /* Sources */,
+				8D1107270486CEB800E47090 /* Workspace.app */,
+			);
+			sourceTree = "<group>";
+		};
+		8D1107310486CEB800E47090 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				30000026 /* App */,
+				30000001 /* Modules */,
+				30000002 /* Utilities */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		30000026 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				20000025 /* WorkspaceApp.swift */,
+				20000024 /* MainContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		30000001 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				30000003 /* AI */,
+				30000004 /* CommandPalette */,
+				30000005 /* Documents */,
+				30000006 /* Editor */,
+				30000007 /* Folders */,
+				30000008 /* Notes */,
+				30000009 /* Persistence */,
+				30000010 /* Settings */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		30000003 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				20000015 /* AIService.swift */,
+				30000011 /* Models */,
+				30000012 /* ViewModels */,
+				30000013 /* Views */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		30000011 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				20000013 /* AIModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		30000012 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				20000012 /* AIWritingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30000013 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000014 /* AIWritingSuiteView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000004 /* CommandPalette */ = {
+			isa = PBXGroup;
+			children = (
+				30000014 /* ViewModels */,
+				30000015 /* Views */,
+			);
+			path = CommandPalette;
+			sourceTree = "<group>";
+		};
+		30000014 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				20000002 /* CommandPaletteViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30000015 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000003 /* CommandPaletteView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000005 /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				30000016 /* Services */,
+				30000017 /* ViewModels */,
+				30000018 /* Views */,
+			);
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		30000016 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				20000018 /* ExportService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		30000017 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				20000016 /* DocumentViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30000018 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000017 /* DocumentDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000006 /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				20000009 /* MarkdownEngine.swift */,
+				30000019 /* ViewModels */,
+				30000020 /* Views */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		30000019 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				20000008 /* EditorViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30000020 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000011 /* MarkdownEditorView.swift */,
+				20000010 /* MarkdownTextView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000007 /* Folders */ = {
+			isa = PBXGroup;
+			children = (
+				30000021 /* ViewModels */,
+				30000022 /* Views */,
+			);
+			path = Folders;
+			sourceTree = "<group>";
+		};
+		30000021 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				20000004 /* FolderViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30000022 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000005 /* SidebarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000008 /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				30000023 /* ViewModels */,
+				30000024 /* Views */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+		30000023 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				20000006 /* NoteViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30000024 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000007 /* NoteListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000009 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				20000022 /* Document.swift */,
+				20000020 /* Folder.swift */,
+				20000021 /* Note.swift */,
+				20000019 /* PersistenceController.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		30000010 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				30000025 /* Views */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		30000025 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20000001 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30000002 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				20000023 /* KeychainService.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* END PBXGroup */
+
+/* BEGIN PBXNativeTarget */
+		8D1107260486CEB800E47090 /* Workspace */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C01FCF4A08A954540054247B /* Build configuration list for PBXNativeTarget "Workspace" */;
+			buildPhases = (
+				8D1107280486CEB800E47090 /* Sources */,
+				8D1107290486CEB800E47090 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Workspace;
+			productName = Workspace;
+			productReference = 8D1107270486CEB800E47090 /* Workspace.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* END PBXNativeTarget */
+
+/* BEGIN PBXProject */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8D1107260486CEB800E47090 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = C01FCF4E08A954540054247B /* Build configuration list for PBXProject "Workspace" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8D1107230486CEB800E47090;
+			productRefGroup = 8D1107230486CEB800E47090;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D1107260486CEB800E47090 /* Workspace */,
+			);
+		};
+/* END PBXProject */
+
+/* BEGIN PBXSourcesBuildPhase */
+		8D1107280486CEB800E47090 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10000001 /* SettingsView.swift */,
+				10000002 /* CommandPaletteViewModel.swift */,
+				10000003 /* CommandPaletteView.swift */,
+				10000004 /* FolderViewModel.swift */,
+				10000005 /* SidebarView.swift */,
+				10000006 /* NoteViewModel.swift */,
+				10000007 /* NoteListView.swift */,
+				10000008 /* EditorViewModel.swift */,
+				10000009 /* MarkdownEngine.swift */,
+				10000010 /* MarkdownTextView.swift */,
+				10000011 /* MarkdownEditorView.swift */,
+				10000012 /* AIWritingViewModel.swift */,
+				10000013 /* AIModels.swift */,
+				10000014 /* AIWritingSuiteView.swift */,
+				10000015 /* AIService.swift */,
+				10000016 /* DocumentViewModel.swift */,
+				10000017 /* DocumentDetailView.swift */,
+				10000018 /* ExportService.swift */,
+				10000019 /* PersistenceController.swift */,
+				10000020 /* Folder.swift */,
+				10000021 /* Note.swift */,
+				10000022 /* Document.swift */,
+				10000023 /* KeychainService.swift */,
+				10000024 /* MainContentView.swift */,
+				10000025 /* WorkspaceApp.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* END PBXSourcesBuildPhase */
+
+/* BEGIN XCBuildConfiguration */
+		C01FCF4B08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Workspace;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C01FCF4C08A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Workspace;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C01FCF4F08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C01FCF5008A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* END XCBuildConfiguration */
+
+/* BEGIN XCConfigurationList */
+		C01FCF4A08A954540054247B /* Build configuration list for PBXNativeTarget "Workspace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4B08A954540054247B /* Debug */,
+				C01FCF4C08A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01FCF4E08A954540054247B /* Build configuration list for PBXProject "Workspace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4F08A954540054247B /* Debug */,
+				C01FCF5008A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* END XCConfigurationList */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}
